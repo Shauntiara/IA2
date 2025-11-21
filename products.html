@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<title>Products - The Glam Hub Co.</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+	<h1>The Glam Hub Co.</h1>
+	<p class="tagline">Your one-stop shop for hair, lashes, and nails!</p>
+	<div class="category-menu">
+		<button data-category="all">All</button>
+		<button data-category="hair">Hair</button>
+		<button data-category="lashes">Lashes</button>
+		<button data-category="nails">Nails</button>
+	</div>
+	<div class="cart-icon" onclick="window.location.href='cart.html'">
+    		🛒 <span id="cartCount">0</span>
+	</div>
+
+	<div id="productList" class="products-container"></div>
+
+	<div class="view-cart-container">
+    		<button class="view-cart-btn" onclick="window.location.href='cart.html'">View Cart</button>
+	</div>
+	<div class="center-btn">
+    		<button onclick="window.location.href='aboutUs.html'" class="about-btn">About Us</button>
+	</div>
+
+	<script src="script.js"></script>
+</body>
+</html>
